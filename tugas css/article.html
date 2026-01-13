@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #DBDBDB;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #630A10;
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex: 1;
+    padding: 1rem;
+    gap: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.sidebar-header {
+    flex: 1;
+    min-width: 200px;
+}
+
+.sidebar1{
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    min-height: 80vh;
+}
+
+.sidebar1 ol {
+    list-style: none;
+    margin-bottom: 1rem;
+}
+
+.sidebar1 a {
+    display: block;
+    text-decoration: none;
+    color: #2c3e50;
+    padding: 0.8rem;
+    margin-bottom: 0.5rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    font-weight: 500;
+}
+
+.sidebar1 a:hover {
+    background-color: #f0f0f0;
+    color: #630A10;
+}
+
+.article {
+    flex: 2;
+    min-width: 300px;
+}
+
+.content {
+    background-color: white;
+    min-height: 80vh;
+    padding: 2rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.content h3 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.content img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 0 auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content p {
+    padding: 0.2rem;
+    margin-bottom: 0.2rem;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+
+footer {
+    background-color: #630A10;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Toko Sembako Mas Daffa</h1>
+    </header>
+
+    <main>
+        <section class="sidebar1">
+            <div class="content">
+                <ol><a href="index.html">Beranda</a></ol>
+                <ol><a href="article.html">Artikel</a></ol>
+                <ol><a href="profile.html">profile</a></ol>
+            </div>
+        </section>
+
+        <section class="article">
+            <div class="content">
+                <h3>Pilar Ekonomi Rakyat yang Tak Tergantikan di Sudut Negeri</h3>
+               <a href="index.html"><img src="beranda.jpg" alt="toko" width="300px"></a>
+               <p>Di setiap sudut kota, dari perkampungan hingga perumahan modern, kehadiran toko sembako hampir tak pernah absen. Toko ini menjadi bagian tak terpisahkan dari kehidupan masyarakat, menyediakan berbagai kebutuhan pokok mulai dari beras, minyak goreng, gula, tepung, hingga telur dan aneka bumbu dapur. Dengan lokasinya yang strategis dan mudah dijangkau, toko sembako kerap menjadi pilihan pertama bagi ibu-rumah tangga atau para orang tua yang ingin berbelanja secara praktis tanpa perlu pergi jauh ke pasar atau supermarket besar.</p>
+               <br>
+               <p>Selain menyediakan barang-barang pokok, toko sembako juga kerap menjadi pusat informasi dan interaksi sosial warga sekitar. Pemilik toko biasanya bukan hanya seorang penjual, tetapi juga pendengar yang baik bagi para pelanggan setianya. Obrolan ringan tentang harga bahan pokok, kabar terkini di lingkungan, atau sekadar menanyakan kabar keluarga sering terjadi di antara rak-rak berisi barang dagangan. Kehangatan inilah yang menciptakan ikatan emosional dan rasa kekeluargaan, sesuatu yang jarang ditemui di ritel modern.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Toko Sembako Mas Daffa.</p>
+    </footer>
+</body>
+</html>

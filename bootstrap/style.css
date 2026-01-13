@@ -1,0 +1,8 @@
+.hero-section {
+    text-align: center;
+    padding: 15rem 1rem;
+    background-image: url(back.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
